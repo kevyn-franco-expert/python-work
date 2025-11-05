@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  newsela-analysis:
+    build: .
+    container_name: newsela-quiz-analyzer
+    volumes:
+      - ./data:/app/data
+    environment:
+      - PYTHONUNBUFFERED=1
